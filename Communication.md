@@ -5,7 +5,7 @@
 3. When someone asks a question, who should reply? _**Answer the question if you know the answer or have a comment to add. If your question is for a specific person, tag them.**_
 
 
-**### Schedule team meetings**
+### **Schedule team meetings**
 Weekly team meeting on Monday & Wednesday from 3:30-5:20 pm PST. 
 
 
