@@ -29,7 +29,7 @@
 
 ## Wednesday 10/14
 
-### 3:35-4:10pm with Alannah
+### 3:35-3:50pm with Alannah
 _Agenda TBD_
 
 ### Team Meeting
