@@ -1,0 +1,38 @@
+## Monday 10/12
+
+### 3:35-3:50pm with Amy
+* This week’s accomplishments
+  * Finished HW1
+  * We each came up with our own draft problem statement based on our topic
+  * Akoly helped facilitate us finalizing our final problem statement, and uploaded our communication policies to the GitHub wiki
+  * Shareen created our logo
+  * Grady did the README for HW1
+* Homework 1 feedback
+  * Expect feedback on Tuesday 10/13, likely in the morning
+* Homework 2
+  * Ideate broadly, and then narrow focus
+
+### Team Meeting
+* Miro brainstorming
+  * Broad brainstorming
+  * Put into categories
+  * Created user flow
+* **TODO by Wednesday (Everyone):** Find one academic article and summarize it
+* **TODO by Wednesday (Everyone):** Create a low fidelity mockup. 3 screens:
+  1. what users see when they search for a specific location
+  2. what users home screen look like (dashboard)
+  3. what information users see when they click into a location
+* Links shared:
+  * [Miro Board](https://miro.com/welcomeonboard/DIpJxpmXGm1NAbj9uPHrDuEXcn21UF6BJY78dcQSDBduxKfn7YOc8K1M9SbYDN6p)
+  * [CDC COVID-19 Data Tracker : Daily Trends](https://covid.cdc.gov/covid-data-tracker/#trends_dailytrendscases)
+  * [Cover Covid-19](https://covercovid-19.com/)
+
+## Wednesday 10/14
+
+### 3:35-4:10pm with Alannah
+_Agenda TBD_
+
+### Team Meeting
+* Review academic articles & summaries
+* Review low fidelity mockups
+  * [Trey's Figma](https://www.figma.com/file/DYil0ZubKPuFDBuUiSS1v7/BaseCheck-Design?node-id=0%3A1)
