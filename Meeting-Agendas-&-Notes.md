@@ -34,9 +34,11 @@
 
 ### Team Meeting
 * Review academic articles & summaries
+  * Grady: [COVID-19–Related Infodemic and Its Impact on Public Health: A Global Social Media Analysis](https://www.ajtmh.org/content/journals/10.4269/ajtmh.20-0812)
 * Review low fidelity mockups
   * [Trey's Figma](https://www.figma.com/file/DYil0ZubKPuFDBuUiSS1v7/BaseCheck-Design?node-id=0%3A1)
   * [Akoly's Figma](https://www.figma.com/file/JXB4KxyGNg8oyvfxfvUUdQ/BaseCheck?node-id=0%3A1)
+  * [Grady's Whimsical](https://whimsical.com/C7XKVd2r6phkeriqvLiVAD)
 * Revisit problem statement
 * Discuss API / backend
   * Flash/Python (if backend needed)
