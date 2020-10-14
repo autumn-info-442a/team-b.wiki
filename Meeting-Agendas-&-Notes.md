@@ -31,6 +31,9 @@
 
 ### 3:35-3:50pm with Alannah
 * Discuss Homework 1 feedback from Amy
+  * provide reasoning for our claim
+* Software Qualities
+  * accessibility, usability, efficiency, usefulness
 
 ### Team Meeting
 * Review academic articles & summaries
