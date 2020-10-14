@@ -37,3 +37,4 @@
 * Review low fidelity mockups
   * [Trey's Figma](https://www.figma.com/file/DYil0ZubKPuFDBuUiSS1v7/BaseCheck-Design?node-id=0%3A1)
 * Revisit problem statement
+* Discuss API / backend
