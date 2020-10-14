@@ -30,9 +30,10 @@
 ## Wednesday 10/14
 
 ### 3:35-3:50pm with Alannah
-_Agenda TBD_
+* Discuss Homework 1 feedback from Amy
 
 ### Team Meeting
 * Review academic articles & summaries
 * Review low fidelity mockups
   * [Trey's Figma](https://www.figma.com/file/DYil0ZubKPuFDBuUiSS1v7/BaseCheck-Design?node-id=0%3A1)
+* Revisit problem statement
