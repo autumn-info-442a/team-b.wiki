@@ -48,3 +48,6 @@
 * Discuss API / backend
   * Flash/Python (if backend needed)
   * CoverCovid-19 API for county information
+* **TODO (Everyone):** Find a relating article
+* **TODO (Shareen & Akoly):** Draft solution by Friday or Saturday
+* **TODO (Everyone):** Look over problem statement
