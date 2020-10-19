@@ -65,4 +65,4 @@
 * Anything to add to the agenda for our meeting with Amy?
 * HW3 Requirements
   * Read over it if we haven't already
-  * Trey (dev) leads discussion
+  * Trey & Akoly (devs) leads discussion
