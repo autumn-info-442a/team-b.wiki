@@ -54,15 +54,17 @@
 
 ## Monday, October 19
 
-### 4:30-4:45pm with Amy
+### 4:50-5:05pm with Amy
 * This week's accomplishments
   * Significant revisions to our problem statement
   * Met with Alannah and got valuable feedback
   * Finished Solution - Shareen put together final version after all of our initial designs
+* HW3
+  * Look over some of our requirements
 
 ### Team Meeting
 * Check-in regarding anything, issues, etc
 * Anything to add to the agenda for our meeting with Amy?
 * HW3 Requirements
   * Read over it if we haven't already
-  * Trey & Akoly (devs) leads discussion
+  * Trey & Akoly (devs) lead discussion
