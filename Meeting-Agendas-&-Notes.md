@@ -61,6 +61,7 @@
   * Finished Solution - Shareen put together final version after all of our initial designs
 * HW3
   * Look over some of our requirements
+  * See notes on Google document
 
 ### Team Meeting
 * Check-in regarding anything, issues, etc
@@ -68,3 +69,4 @@
 * HW3 Requirements
   * Read over it if we haven't already
   * Trey & Akoly (devs) lead discussion
+  * **TODO by Wednesday (Everyone):** Improve requirements for assigned sections
