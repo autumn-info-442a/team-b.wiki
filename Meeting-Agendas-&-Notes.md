@@ -76,10 +76,11 @@
 ### 4:50-5:05pm with Alannah
 * HW2 recap
   * problem statement revisions went well, thank you for the feedback
-  * Any tips on revising the design spec?
+  * We're working on modifying the design spec
 * HW3: Requirements
   * Walk through a couple of our requirements
 * Accessible color gradients
+* COVID risk: how to calculate? discuss ideas
 
 ### Team Meeting
 * Discuss HW2 revisions
