@@ -70,3 +70,22 @@
   * Read over it if we haven't already
   * Trey & Akoly (devs) lead discussion
   * **TODO by Wednesday (Everyone):** Improve requirements for assigned sections
+
+## Wednesday, October 21
+
+### 4:50-5:05pm with Alannah
+* HW2 recap
+  * problem statement revisions went well, thank you for the feedback
+  * Any tips on revising the design spec?
+* HW3: Requirements
+  * Step through a couple of our requirements
+
+### Team Meeting
+* Discuss HW2 revisions
+  * When would we like to resubmit for a regrade?
+  * figure out which issues should be addressed before continuing work on requirements
+* HW3: Requirements
+  * PM/Dev leads
+  * Share out our improvements
+  * Work through requirements collaboratively; follow the activity on Canvas
+  * Determine timeline for finishing assignment
