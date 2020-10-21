@@ -81,6 +81,7 @@
   * Walk through a couple of our requirements
 * Accessible color gradients
 * COVID risk: how to calculate? discuss ideas
+* United States - to include or not? show design ideas
 
 ### Team Meeting
 * Discuss HW2 revisions
