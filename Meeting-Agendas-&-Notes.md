@@ -78,7 +78,8 @@
   * problem statement revisions went well, thank you for the feedback
   * Any tips on revising the design spec?
 * HW3: Requirements
-  * Step through a couple of our requirements
+  * Walk through a couple of our requirements
+* Accessible color gradients
 
 ### Team Meeting
 * Discuss HW2 revisions
