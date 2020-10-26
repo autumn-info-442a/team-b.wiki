@@ -92,3 +92,13 @@
   * Share out our improvements
   * Work through requirements collaboratively; follow the activity on Canvas
   * Determine timeline for finishing assignment
+
+## Monday 10/26
+
+### 4:30-4:45pm with Amy
+* Requirements
+
+### Team Meeting
+* Check-in
+* HW3: Architecture
+  * Devs lead
