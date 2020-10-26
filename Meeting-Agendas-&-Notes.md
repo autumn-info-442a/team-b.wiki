@@ -52,7 +52,7 @@
 * **TODO (Shareen & Akoly):** Draft solution by Friday or Saturday
 * **TODO (Everyone):** Look over problem statement
 
-## Monday, October 19
+## Monday, 10/19
 
 ### 4:50-5:05pm with Amy
 * This week's accomplishments
@@ -71,7 +71,7 @@
   * Trey & Akoly (devs) lead discussion
   * **TODO by Wednesday (Everyone):** Improve requirements for assigned sections
 
-## Wednesday, October 21
+## Wednesday, 10/21
 
 ### 4:50-5:05pm with Alannah
 * HW2 recap
