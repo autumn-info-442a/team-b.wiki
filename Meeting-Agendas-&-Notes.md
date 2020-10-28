@@ -102,3 +102,14 @@
 * Check-in
 * HW3: Architecture
   * Devs lead
+
+## Wednesday 10/28
+
+### 4:30-4:45pm with Alannah
+* Architecture
+
+### Team Meeting
+* Review architecture
+* Work on revisions of previous homework assignments
+  * HW2: Design
+  * HW3: Requirements
