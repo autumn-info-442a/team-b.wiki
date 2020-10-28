@@ -113,3 +113,8 @@
 * Work on revisions of previous homework assignments
   * HW2: Design
   * HW3: Requirements
+* Ownership:
+  * Akoly: SearchBar
+  * Grady: CountyCard
+  * Shareen: USDashboard
+  * Trey: everything else
