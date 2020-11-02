@@ -118,3 +118,12 @@
   * Grady: CountyCard
   * Shareen: USDashboard
   * Trey: everything else
+
+## Monday 11/2
+
+### 4:15-4:30pm with Amy
+* 
+
+### Team Meeting
+* Discuss topics for meeting with Amy
+* HW5: Plan
