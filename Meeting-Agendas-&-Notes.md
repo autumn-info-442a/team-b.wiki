@@ -127,3 +127,7 @@
 ### Team Meeting
 * Discuss topics for meeting with Amy
 * HW5: Plan
+
+## Wednesday 11/4
+
+### 4:15-4:30pm with Alannah
