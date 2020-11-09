@@ -135,7 +135,7 @@
 ## Monday 11/9
 
 ### 3:55-4:10pm with Amy
-* 
+* Change requirements - API issues
 
 ### Team Meeting
 * Architecture revisions?
