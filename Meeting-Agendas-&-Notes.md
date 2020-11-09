@@ -131,3 +131,12 @@
 ## Wednesday 11/4
 
 ### 4:15-4:30pm with Alannah
+
+## Monday 11/9
+
+### 3:55-4:10pm with Amy
+* 
+
+### Team Meeting
+* Architecture revisions?
+* Dev progress check-in
