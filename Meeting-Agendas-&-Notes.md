@@ -140,3 +140,10 @@
 ### Team Meeting
 * Architecture revisions?
 * Dev progress check-in
+
+## Monday 11/16
+
+### 3:35-3:50pm with Amy
+*  
+
+### Team Meeting
