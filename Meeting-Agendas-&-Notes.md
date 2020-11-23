@@ -152,6 +152,8 @@
 
 ### 4:55-5:10pm with Amy
 * GitHub issues templates
+* Annotated requirements
 
 ### Team Meeting
 * Progress update from each person
+* Deployment
