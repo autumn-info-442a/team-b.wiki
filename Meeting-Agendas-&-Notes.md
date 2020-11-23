@@ -147,3 +147,11 @@
 *  
 
 ### Team Meeting
+
+## Monday 11/23
+
+### 4:55-5:10pm with Amy
+* GitHub issues templates
+
+### Team Meeting
+* Progress update from each person
