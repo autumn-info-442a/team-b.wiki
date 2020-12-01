@@ -157,3 +157,13 @@
 ### Team Meeting
 * Progress update from each person
 * Deployment
+
+## Monday 11/30
+
+### 4:35-4:50pm with Amy
+* 
+
+### Team Meeting
+* Mobile layout
+* U.S. Dashboard
+* Move Search button
