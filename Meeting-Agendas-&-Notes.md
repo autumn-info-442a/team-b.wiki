@@ -167,3 +167,10 @@
 * Mobile layout
 * U.S. Dashboard
 * Move Search button
+
+## Monday 12/7
+
+### 4:15-4:30pm with Amy
+
+### Team Meeting
+* discuss outstanding issues
